@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#150E24">
+  <meta name="robots" content="noindex,nofollow">
+  <title>小薯条福利社 · 礼物进度查询</title>
+  <link rel="stylesheet" href="/css/style.css?v=9">
+</head>
+<body>
+  <div id="app">
+    <section id="home" class="screen on">
+      <div class="hero"></div>
+      <div class="wrap">
+        <div class="brand">
+          <div class="logo">🍟</div>
+          <div>
+            <div class="brand-name" id="siteName">小薯条福利社</div>
+            <div class="brand-sub">XULAIDE CLUB</div>
+          </div>
+        </div>
+        <div class="headline">
+          <div class="eyebrow" id="siteSub">礼物进度查询</div>
+          <h1>看看你的<em>礼物</em><br>走到哪一步了</h1>
+        </div>
+        <div class="panel">
+          <div class="label">输入你的抖音号</div>
+          <input id="accInput" type="text" autocomplete="off" spellcheck="false" placeholder="例如填写主页上的抖音号">
+          <button class="btn" id="btnQuery">立即查询</button>
+          <button class="entry" id="btnReg">看现在在登记什么 ›</button>
+          <p class="hint" id="queryHint">抖音号在主页「抖音号」一栏，昵称查不到</p>
+        </div>
+        <div id="homeContacts"></div>
+        <div class="meta" id="updLine">数据加载中</div>
+      </div>
+    </section>
+
+    <section id="result" class="screen">
+      <div class="topbar">
+        <button class="back" data-go="home">‹</button>
+        <div class="ttl">我的礼物</div>
+        <button class="link" id="lnkReg2" data-go="reg">去填 WPS 表单 ›</button>
+      </div>
+      <div id="resultBody"></div>
+    </section>
+
+    <section id="miss" class="screen">
+      <div class="topbar">
+        <button class="back" data-go="home">‹</button>
+        <div class="ttl">没找到</div>
+      </div>
+      <div class="empty">
+        <div class="empty-icon">🍟</div>
+        <h2>这个抖音号还没有登记</h2>
+        <p>核对一下，多半是这三种情况</p>
+        <ol class="reasons">
+          <li>填的是昵称，不是抖音号</li>
+          <li>抖音号区分大小写</li>
+          <li>用的是另一个号登记的</li>
+        </ol>
+        <button class="btn" data-go="home">重新输入</button>
+        <button class="btn ghost" data-go="reg">去填 WPS 表单</button>
+        <p class="hint" id="missHelp"></p>
+      </div>
+    </section>
+
+    <section id="reg" class="screen">
+      <div class="topbar">
+        <button class="back" data-go="home">‹</button>
+        <div class="ttl">正在登记</div>
+      </div>
+      <div id="regBody"></div>
+    </section>
+
+    <section id="admin" class="screen">
+      <div class="topbar">
+        <button class="back" data-go="home">‹</button>
+        <div class="ttl">管理</div>
+        <button class="link" id="btnLogout" hidden>退出</button>
+      </div>
+      <div id="adminBody"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="/js/app.js?v=10"></script>
+</body>
+</html>
